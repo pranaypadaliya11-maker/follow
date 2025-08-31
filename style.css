@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    height: 100vh;
+    background: #111;
+}
+.box{
+    width: 40px;
+    height: 40px;
+    background: blue;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 8px;
+    pointer-events: none;
+    transition: transform 0.05s linear;
+}
+h1{
+    color: blanchedalmond;
+}
